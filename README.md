@@ -14,6 +14,9 @@ Used by 4Geeks.com and 4Geeks Academy students, this template helps to bootstrap
 3. Start coding! and the vite dev server with live reload by typing: `$ npm run start`
 
 
+change de word "styling" to "style" 
+
+
 ### Styling
 
 You can update the `./index.css` or create new `.css` files and import them into your current css or js files depending on your needs.
